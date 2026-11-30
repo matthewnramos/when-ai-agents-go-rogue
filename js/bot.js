@@ -129,7 +129,7 @@
   const site = (host, side, f, extra) => host && fit({ host, side, f, free: true, calm: true, ...extra });
   const label = (sel) => { const h = $(sel); return h && site(h, "top", Math.min(0.5, 70 / (h.offsetWidth || 1))); };
   const REGIONS = [
-    { el: $(".hero"), rogue: false, spots: () => [site($(".hero .glitch"), "top", 0.5)] },
+    { el: $(".hero"), rogue: false, spots: () => [site($("#ann-panel"), "top", 0.8)] },
     { el: $("#quiz"), rogue: false, spots: () => [label("#quiz .eyebrow"), site($("#quiz-card"), "right", 0.2)] },
     { el: section, story: true },
     { el: $("#explore"), rogue: true, spots: () => [label("#explore .eyebrow"), site($("#explore .counter-row .counter:last-child"), "right", 0.5)] },

@@ -46,6 +46,7 @@ Then visit http://localhost:8000.
 index.html              page markup
 css/style.css           styles
 js/main.js              data loading, nav, progress rail, tooltip, incident drawer
+js/hero.js              annunciator lamp panel in the hero
 js/quiz.js, quiz-data.js  Human or AI? game
 js/charts.js            reusable D3 charts + Explore section
 js/story.js             scrollytelling scenes (Scrollama)

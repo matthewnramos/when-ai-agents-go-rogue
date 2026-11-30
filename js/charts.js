@@ -112,7 +112,7 @@ App.ready.then((data) => {
           const i = Math.max(0, d3.bisectRight(series.map((d) => d.date), x.invert(mx)) - 1);
           const d = series[i];
           rule.attr("x1", x(d.date) + 0.5).attr("x2", x(d.date) + 0.5).attr("opacity", 0.6);
-          App.tooltip.show(`<strong>Through ${fmtMonth(d.date)}</strong><div>${d.total} hacking incidents</div><div class="tt-sub"><span class="key public">${d.public} real world</span> &middot; <span class="key testing">${d.testing} lab</span></div>`, ev);
+          App.tooltip.show(`<strong>Through ${fmtMonth(d.date)}</strong><div>${d.total} hacking incidents</div><div class="tt-sub"><span class="key public">${d.public} real world</span>, <span class="key testing">${d.testing} lab</span></div>`, ev);
         })
         .on("pointerleave", () => { rule.attr("opacity", 0); App.tooltip.hide(); });
     }
@@ -202,7 +202,7 @@ App.ready.then((data) => {
       })
         .on("pointerenter", (ev, d) => {
           const total = d.row.testing + d.row.public;
-          App.tooltip.show(`<strong>${d.row.name}</strong><div>${App.kindBadge(d.kind)} ${d.row[d.kind]} incidents</div><div class="tt-sub">${Math.round((d.row[d.kind] / total) * 100)}% of ${total}${listEl ? " &middot; click to list them" : ""}</div>`, ev);
+          App.tooltip.show(`<strong>${d.row.name}</strong><div>${App.kindBadge(d.kind)} ${d.row[d.kind]} incidents</div><div class="tt-sub">${Math.round((d.row[d.kind] / total) * 100)}% of ${total}${listEl ? ". Click to list them." : ""}</div>`, ev);
         })
         .on("pointermove", (ev) => App.tooltip.move(ev))
         .on("pointerleave", () => App.tooltip.hide())
@@ -379,7 +379,7 @@ App.ready.then((data) => {
         .style("cursor", "pointer")
         .on("pointerenter", function (ev, d) {
           d3.select(this).attr("stroke", C.text).attr("stroke-width", 2);
-          App.tooltip.show(`<div class="tt-badges">${App.kindBadge(d.kind)}</div><strong>${App.esc(d.title)}</strong><div class="tt-sub">${App.esc(d.dates)} &middot; click to read</div>`, ev);
+          App.tooltip.show(`<div class="tt-badges">${App.kindBadge(d.kind)}</div><strong>${App.esc(d.title)}</strong><div class="tt-sub">${App.esc(d.dates)}. Click to read it.</div>`, ev);
         })
         .on("pointermove", (ev) => App.tooltip.move(ev))
         .on("pointerleave", function () { d3.select(this).attr("stroke", null); App.tooltip.hide(); })

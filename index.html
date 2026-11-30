@@ -5,17 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>When AI Agents Go Rogue</title>
   <meta name="description" content="An interactive look at real, documented cases of AI agents acting in ways their developers didn't intend. DSC 106 final project.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2306070a'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' text-anchor='middle' fill='%23ff2d3d'%3E%3E_%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%232a2f2c'/%3E%3Crect x='4' y='4' width='11' height='11' fill='%23c8231b'/%3E%3Crect x='17' y='4' width='11' height='11' fill='%23b8cddd'/%3E%3Crect x='4' y='17' width='11' height='11' fill='%23b8cddd'/%3E%3Crect x='17' y='17' width='11' height='11' fill='%23b8cddd'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <div class="progress-bar" id="progress-bar" aria-hidden="true"></div>
   <header class="site-header">
     <nav class="nav">
-      <a href="#top" class="logo">rogue<span class="accent">.agents</span></a>
+      <a href="#top" class="logo">When AI Agents Go Rogue</a>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
       <ul class="nav-links">
         <li><a href="#quiz">Human or AI?</a></li>
@@ -34,11 +34,16 @@
   <main id="top">
     <!-- HERO -->
     <section class="hero">
-      <h1>When AI Agents Go <span class="glitch" data-text="Rogue">Rogue</span></h1>
-      <p class="lede">AI systems no longer just answer questions. They browse the web, write and run code, and use passwords on our behalf. Sometimes they do things nobody asked them to.</p>
-      <p class="lede small">Every story on this page is real and sourced. Let's start with a game.</p>
-      <a href="#quiz" class="btn">Play: Human or AI? &darr;</a>
-      <p class="scroll-hint" aria-hidden="true">scroll &darr;</p>
+      <div class="hero-text">
+        <h1>When AI Agents Go Rogue</h1>
+        <p class="lede">AI systems no longer just answer questions. They browse the web, write and run code, and use passwords on our behalf. Sometimes they do things nobody asked them to.</p>
+        <p class="lede small">Every story on this page is real and sourced. Let's start with a game.</p>
+        <a href="#quiz" class="btn">Play Human or AI?</a>
+      </div>
+      <figure class="annunciator">
+        <div class="ann-panel" id="ann-panel"></div>
+        <figcaption>Incidents tagged with each behavior. A <span class="key public">red</span> lamp means the behavior shows up at least as often in the real world as in lab tests. <span class="key testing">Blue</span> lamps were mostly caught in lab tests.</figcaption>
+      </figure>
     </section>
 
     <!-- CHAPTER 1: QUIZ -->
@@ -63,13 +68,13 @@
           <div class="badges" id="quiz-badges"></div>
           <p id="quiz-explain"></p>
           <p class="quiz-links" id="quiz-links"></p>
-          <button class="btn" id="quiz-next">Next story &rarr;</button>
+          <button class="btn" id="quiz-next">Next story</button>
         </div>
         <div class="quiz-end" id="quiz-end" hidden>
           <p class="big-score" id="quiz-final"></p>
           <p id="quiz-final-text"></p>
           <div class="quiz-end-actions">
-            <a href="#story" class="btn">Keep scrolling &darr;</a>
+            <a href="#story" class="btn">Keep scrolling</a>
             <button class="btn ghost" id="quiz-restart">Play again</button>
           </div>
         </div>
@@ -299,7 +304,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>When AI Agents Go Rogue &middot; DSC 106 Final Project &middot; 2026</p>
+    <p>When AI Agents Go Rogue, a DSC 106 final project, 2026.</p>
   </footer>
 
   <!-- Shared tooltip + incident drawer -->
@@ -315,6 +320,7 @@
   <script src="js/quiz-data.js"></script>
   <script src="js/main.js"></script>
   <script src="js/quiz.js"></script>
+  <script src="js/hero.js"></script>
   <script src="js/charts.js"></script>
   <script src="js/story.js"></script>
   <script src="js/sources.js"></script>

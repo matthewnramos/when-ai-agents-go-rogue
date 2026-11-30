@@ -47,7 +47,7 @@ App.ready.then((data) => {
   /* ---------- scenes ---------- */
   const SCENES = {
     grid:       { layer: "dots", layout: "grid", color: false, head: ["AI Misalignment Watch", `${stats.total} incidents`, "Each dot is one unique incident"] },
-    "grid-kind":{ layer: "dots", layout: "grid", color: true,  head: ["Where they were caught", `${stats.testing} lab · ${stats.public} real world`, "Lab tests vs. real-world incidents"] },
+    "grid-kind":{ layer: "dots", layout: "grid", color: true,  head: ["Where they were caught", `${stats.testing} in the lab, ${stats.public} in the real world`, "Lab tests vs. real-world incidents"] },
     timeline:   { layer: "dots", layout: "timeline", color: true, head: ["When they happened", "Incidents by month", `Only ${stats.pre2026} before 2026`] },
     surge:      { layer: "dots", layout: "timeline", color: true, annot: "surge", head: ["2026", `${stats.y2026} incidents in 2026`, `Peak: ${stats.peakMonth} (${stats.peakCount})`] },
     real:       { layer: "dots", layout: "real", color: true, head: ["Outside the lab", `${stats.public} real-world incidents`, "Lab tests faded out"] },
@@ -120,7 +120,7 @@ App.ready.then((data) => {
         .on("pointerenter", function (ev, d) {
           if (+d3.select(this).attr("data-op") < 0.5) return;
           d3.select(this).attr("stroke", C.text).attr("stroke-width", 2);
-          App.tooltip.show(`<div class="tt-badges">${App.kindBadge(d.kind)}</div><strong>${App.esc(d.title)}</strong><div class="tt-sub">${App.esc(d.dates)} &middot; click to read</div>`, ev);
+          App.tooltip.show(`<div class="tt-badges">${App.kindBadge(d.kind)}</div><strong>${App.esc(d.title)}</strong><div class="tt-sub">${App.esc(d.dates)}. Click to read it.</div>`, ev);
         })
         .on("pointermove", (ev) => App.tooltip.move(ev))
         .on("pointerleave", function () { d3.select(this).attr("stroke", null); App.tooltip.hide(); })
@@ -181,6 +181,7 @@ App.ready.then((data) => {
     App.tooltip.hide();
     Object.entries(layers).forEach(([k, el]) => el.classList.toggle("active", k === scene.layer));
     [head.kicker.textContent, head.title.textContent, head.sub.textContent] = scene.head;
+    head.title.dataset.layer = scene.layer; // lets CSS tint the title to match its chart
     legend.classList.toggle("muted-legend", scene.layer === "heat" || (scene.layer === "dots" && !scene.color));
     legend.querySelector(".g-hint").textContent = HINTS[scene.layer];
 

@@ -53,7 +53,7 @@ App.ready.then((data) => {
       els.links.innerHTML = r.sources.map((s) => `<a href="${e(s.url)}" target="_blank" rel="noopener">${e(s.label)} &nearr;</a>`).join(" &middot; ");
     }
     els.explain.textContent = r.explain;
-    els.next.textContent = i === rounds.length - 1 ? "See your score →" : "Next story →";
+    els.next.textContent = i === rounds.length - 1 ? "See your score" : "Next story";
     els.reveal.hidden = false;
     els.next.focus({ preventScroll: true });
   }
