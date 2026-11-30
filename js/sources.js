@@ -336,7 +336,7 @@ App.ready.then((data) => {
     svg.style("cursor", "pointer");
     App.tooltip.show(
       `<div class="tt-badges">${App.kindBadge(d.kind)}</div><strong>${e(d.title)}</strong>` +
-      `<div class="tt-sub">First reported by <strong class="tt-by">${e(d.by)}</strong> &middot; ${e(fmtDay(parseDay(d.reported)))}</div>` +
+      `<div class="tt-sub">First reported by <strong class="tt-by">${e(d.by)}</strong> on ${e(fmtDay(parseDay(d.reported)))}</div>` +
       `<div class="tt-sub">${n > 1 ? `One of ${n} incidents in` : "In"} &ldquo;${e(trim(d.doc, 72))}&rdquo;</div>` +
       (d.self === true ? `<div class="tt-sub">Reported by the model's own developer${d.developer ? ` (${e(d.developer)})` : ""}.</div>` : "") +
       `<div class="tt-sub">Click to read the story.</div>`, ev);
