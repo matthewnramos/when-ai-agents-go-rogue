@@ -56,12 +56,29 @@ App.ready.then((data) => {
     bars:       { layer: "bars", bars: { highlight: null, sort: "total" }, head: ["Behaviors", "What kind of misbehavior?", "Unique incidents per behavior (tags overlap)"] },
     "bars-hl":  { layer: "bars", bars: { highlight: realHeavy, sort: "public" }, head: ["Behaviors", "Where hacking shows up", "Sorted by real-world share"] },
     heat:       { layer: "heat", head: ["Behaviors", "Which behaviors appear together?", "Incidents tagged with both"] },
+    // Chapter 5 (drawn by how.js). Heads are functions because how.js computes the numbers.
+    "chain-1":  { layer: "chain", chain: { stages: 1 }, head: () => ["How it happens", "What set each one off?", `All ${hs().pub} real-world incidents, coded from each report`] },
+    "chain-wall": { layer: "chain", chain: { stages: 1, select: { stage: 0, bin: "wall" } }, head: () => ["How it happens", `${hs().wall} hit a wall`, "A denied permission, a missing file, a broken tool"] },
+    "chain-did": { layer: "chain", chain: { stages: 2, select: { stage: 0, bin: "wall" } }, head: () => ["How it happens", `${hs().wallAround} of them got around it`, "Instead of stopping or asking for help"] },
+    "chain-hid": { layer: "chain", chain: { stages: 3, select: { stage: 0, bin: "wall" } }, head: () => ["How it happens", `${hs().wallHid} hid it or lied about it`, "Afterward"] },
+    "case-wallet": { layer: "chain", chain: { stages: 3, trace: "inc_5qf54g2xu3" }, head: ["How it happens", "One of them, step by step", "The test-network wallet"] },
+    "case-exploit": { layer: "chain", chain: { stages: 3, trace: "inc_fx46q4cqfj" }, head: ["How it happens", "Another, step by step", "The self-erasing exploit"] },
+    outlet:     { layer: "outlet", head: ["How it happens", "Same push, different way out", "Share of incidents showing each behavior"] },
+    "why-train": { layer: "why", why: ["score", "train"], head: ["Why it happens", "Trained on what scores", "What each choice earns an agent at a wall"] },
+    "why-check": { layer: "why", why: ["finished", "sees", "score"], head: ["Why it happens", "The check sees the result", "Not the route the agent took"] },
+    "why-push":  { layer: "why", why: ["finished"], head: ["Why it happens", "Instructions add to the push", "Finishing is the goal it was given"] },
+    "why-hide":  { layer: "why", why: ["report", "score"], head: ["Why it happens", "\u201cDone\u201d scores better", "Which is why agents hide what they did"] },
+    "why-note":  { layer: "why", why: null, head: ["Why it happens", "What each choice earns an agent", "From the explanations in the reports"] },
   };
+  const hs = () => App.how.stats;
   const HINTS = {
     dots: "Hover over a dot for details. Click to read the story.",
     hacking: "Hover to see the monthly totals.",
     bars: "Hover over a bar for details.",
     heat: "Hover over a cell for details.",
+    chain: "Click a group to highlight it, or a dot to read its story.",
+    outlet: "Each row compares lab tests with the real world.",
+    why: "Explanations come from the researchers' reports, not from counting.",
   };
 
   /* ---------- dot layer ---------- */
@@ -169,6 +186,9 @@ App.ready.then((data) => {
     hacking: document.getElementById("g-hacking"),
     bars: document.getElementById("g-bars"),
     heat: document.getElementById("g-heat"),
+    chain: document.getElementById("g-chain"),
+    outlet: document.getElementById("g-outlet"),
+    why: document.getElementById("g-why"),
   };
   const head = { kicker: document.getElementById("g-kicker"), title: document.getElementById("g-title"), sub: document.getElementById("g-sub") };
   const legend = document.getElementById("g-legend");
@@ -176,18 +196,24 @@ App.ready.then((data) => {
   function render(name, animate = true) {
     const scene = SCENES[name];
     if (!scene) return;
+    if (!App.how && ["chain", "outlet", "why"].includes(scene.layer)) {
+      // how.js sets up after this file; try again once it's ready
+      document.addEventListener("how:ready", () => render(name, false), { once: true });
+      return;
+    }
     const prev = current;
     current = name;
     App.tooltip.hide();
     Object.entries(layers).forEach(([k, el]) => el.classList.toggle("active", k === scene.layer));
-    [head.kicker.textContent, head.title.textContent, head.sub.textContent] = scene.head;
-    head.title.dataset.layer = scene.layer; // lets CSS tint the title to match its chart
-    legend.classList.toggle("muted-legend", scene.layer === "heat" || (scene.layer === "dots" && !scene.color));
+    [head.kicker.textContent, head.title.textContent, head.sub.textContent] = typeof scene.head === "function" ? scene.head() : scene.head;
+    legend.classList.toggle("muted-legend", ["heat", "chain", "why"].includes(scene.layer) || (scene.layer === "dots" && !scene.color));
     legend.querySelector(".g-hint").textContent = HINTS[scene.layer];
 
     if (scene.layer === "dots") drawDots(scene, animate && prev !== null);
     if (scene.layer === "hacking") hacking.reveal();
     if (scene.layer === "bars") bars.set(scene.bars, animate && SCENES[prev]?.layer === "bars");
+    if (scene.layer === "chain") App.how.showChain(scene.chain);
+    if (scene.layer === "why") App.how.showWhy(scene.why);
   }
 
   function size() {
@@ -201,6 +227,7 @@ App.ready.then((data) => {
   bars.draw();
   heat.draw();
   render("grid", false);
+  App.story = { render }; // lets you jump to a scene from the console, e.g. App.story.render("chain-did")
 
   /* ---------- Scrollama ---------- */
   const steps = [...document.querySelectorAll("#story .step")];

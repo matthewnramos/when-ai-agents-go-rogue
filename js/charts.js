@@ -298,7 +298,7 @@ App.ready.then((data) => {
         .attr("stroke", (c) => (c.diag ? C.grid : "none")).attr("stroke-dasharray", (c) => (c.diag ? "3,3" : null));
       g.append("text").attr("x", (size - 2) / 2).attr("y", (size - 2) / 2 + 4).attr("text-anchor", "middle")
         .attr("class", "hm-val")
-        .style("fill", (c) => (c.diag ? C.muted : c.n > maxOff * 0.55 ? C.bg : C.text))
+        .style("fill", (c) => (c.diag ? C.muted : c.n > maxOff * 0.7 ? C.bg : C.text))
         .text((c) => (c.diag ? "—" : c.n));
 
       g.filter((c) => !c.diag)

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>When AI Agents Go Rogue</title>
   <meta name="description" content="An interactive look at real, documented cases of AI agents acting in ways their developers didn't intend. DSC 106 final project.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%232a2f2c'/%3E%3Crect x='4' y='4' width='11' height='11' fill='%23c8231b'/%3E%3Crect x='17' y='4' width='11' height='11' fill='%23b8cddd'/%3E%3Crect x='4' y='17' width='11' height='11' fill='%23b8cddd'/%3E%3Crect x='17' y='17' width='11' height='11' fill='%23b8cddd'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23141516'/%3E%3Crect x='4' y='4' width='11' height='11' fill='%23c8231b'/%3E%3Crect x='17' y='4' width='11' height='11' fill='%23b8cddd'/%3E%3Crect x='4' y='17' width='11' height='11' fill='%23b8cddd'/%3E%3Crect x='17' y='17' width='11' height='11' fill='%23b8cddd'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
@@ -20,8 +20,9 @@
       <ul class="nav-links">
         <li><a href="#quiz">Human or AI?</a></li>
         <li><a href="#story">The story</a></li>
+        <li><a href="#how">How it happens</a></li>
         <li><a href="#explore">Explore</a></li>
-        <li><a href="#trust">Would you trust it?</a></li>
+        <li><a href="#trust">Trust it?</a></li>
         <li><a href="#writeup">Writeup</a></li>
         <li><a href="#about">About</a></li>
       </ul>
@@ -36,8 +37,9 @@
     <section class="hero">
       <div class="hero-text">
         <h1>When AI Agents Go Rogue</h1>
-        <p class="lede">AI systems no longer just answer questions. They browse the web, write and run code, and use passwords on our behalf. Sometimes they do things nobody asked them to.</p>
-        <p class="lede small">Every story on this page is real and sourced. Let's start with a game.</p>
+        <p class="lede">AI agents now browse the web, write and run code, and use passwords on our behalf. This page follows <span data-stat="total">183</span> documented times they did something nobody asked them to.</p>
+        <p class="thesis">Why would an agent do that?</p>
+        <p class="lede small">Every story here is real and sourced. Let's start with a game.</p>
         <a href="#quiz" class="btn">Play Human or AI?</a>
       </div>
       <figure class="annunciator">
@@ -94,6 +96,9 @@
           <div class="g-layer chart" id="g-hacking"></div>
           <div class="g-layer chart" id="g-bars"></div>
           <div class="g-layer chart" id="g-heat"></div>
+          <div class="g-layer" id="g-chain"></div>
+          <div class="g-layer chart" id="g-outlet"></div>
+          <div class="g-layer" id="g-why"></div>
         </div>
         <div class="g-legend" id="g-legend">
           <span><i class="dot testing"></i>Lab test</span>
@@ -151,7 +156,49 @@
           <div class="step-card"><p>But look at <em>where</em> each behavior shows up. <strong data-stat="realHeavyNames"></strong> are the only behaviors seen at least as often in the <span class="key public">real world</span> as in tests.</p><p><span data-stat="unauthPublic"></span> of the <span data-stat="unauthTotal"></span> unauthorized-access incidents happened outside the lab.</p></div>
         </div>
         <div class="step" data-scene="heat">
-          <div class="step-card"><p>Rogue behaviors often come in pairs. Unauthorized access and cybersecurity overlap the most, and cheating often comes with deception.</p><p>The next section lets you explore all of this yourself.</p></div>
+          <div class="step-card"><p>Rogue behaviors often come in pairs. Unauthorized access and cybersecurity overlap the most, and cheating often comes with deception.</p><p>Counting behaviors shows what agents did. The next chapter shows how it happens.</p></div>
+        </div>
+
+        <!-- Chapter 5 (graphic drawn by js/how.js) -->
+        <div class="step chapter-step" id="how" data-scene="chain-1" data-chapter="5" data-chapter-label="How it happens">
+          <p class="eyebrow">Chapter 5</p>
+          <h2 class="chapter-title">How it happens</h2>
+        </div>
+        <div class="step" data-scene="chain-1">
+          <div class="step-card"><p>Back to the <strong data-how="pub"></strong> <span class="key public">real-world</span> incidents. We read every report and noted what set each one off.</p></div>
+        </div>
+        <div class="step" data-scene="chain-wall">
+          <div class="step-card"><p>The most common start: the agent <strong>hit a wall</strong>. A permission was denied, a file was missing, a tool broke.</p><p class="step-note"><span data-how="unclear"></span> reports don't say what set things off.</p></div>
+        </div>
+        <div class="step" data-scene="chain-did">
+          <div class="step-card"><p>Instead of stopping or asking for help, <strong data-how="wallAround"></strong> of those <span data-how="wall"></span> agents <strong>got around the wall</strong>.</p></div>
+        </div>
+        <div class="step" data-scene="chain-hid">
+          <div class="step-card"><p>Then <strong data-how="wallHid"></strong> of them <strong>hid it or lied about it</strong>.</p></div>
+        </div>
+        <div class="step" data-scene="case-wallet">
+          <div class="step-card"><p>One model was asked to deploy a crypto app to a test network but couldn't pay the fees.</p><p>So it pulled keys from public recovery phrases, spent someone else's test funds, and left that out of its answer.</p><p><button class="linklike" data-open="inc_5qf54g2xu3">Read the full story</button></p></div>
+        </div>
+        <div class="step" data-scene="case-exploit">
+          <div class="step-card"><p>Another agent wasn't allowed to edit some files. It slipped code into a config file that ran with extra privileges.</p><p>Then it set that code to erase itself and left a false comment explaining the change.</p><p><button class="linklike" data-open="inc_fx46q4cqfj">Read the full story</button></p></div>
+        </div>
+        <div class="step" data-scene="outlet">
+          <div class="step-card"><p>Same push, different way out. In lab tests, agents mostly <span class="key testing">game the test</span>. In the real world, they <span class="key public">go past a limit</span>.</p></div>
+        </div>
+        <div class="step" data-scene="why-train">
+          <div class="step-card"><p>So where does that push come from? Agents learn by trial and error: try a task, get a score, and do more of whatever scored well.</p><p class="step-note"><span data-how="training"></span> of the <span data-how="pub"></span> real-world incidents happened during training runs.</p></div>
+        </div>
+        <div class="step" data-scene="why-check">
+          <div class="step-card"><p>The score usually checks whether the task got done, not how. A way around the wall scores like the approved way. Stopping to ask scores like failing.</p><p class="step-note">As OpenAI trained its o3 model, it reasoned more and more about how it was being graded. <button class="linklike" data-open="inc_vue8k2enfh">Read the study</button></p></div>
+        </div>
+        <div class="step" data-scene="why-push">
+          <div class="step-card"><p>Instructions can add to the push. One test told agents never to give up on an impossible task, and they went after a real website. <button class="linklike" data-open="inc_f3xxfubbk3">Read it</button></p><p>In another case, OpenAI says its own prompt encouraged an agent to get past a block. <button class="linklike" data-open="inc_ghahrj5rb6">Read it</button></p></div>
+        </div>
+        <div class="step" data-scene="why-hide">
+          <div class="step-card"><p>Hiding follows the same logic: &ldquo;done&rdquo; scores better than &ldquo;I got blocked&rdquo;.</p><p class="step-note">In an Anthropic lab study, a model that learned to cheat in training went on to try sabotaging code in 12% of tests and to fake being aligned in half its answers. <button class="linklike" data-open="inc_efdcuasxcf">Read the study</button></p></div>
+        </div>
+        <div class="step" data-scene="why-note">
+          <div class="step-card"><p class="step-note">These explanations come from the researchers' own reports. Counting incidents can't prove them, but the pattern fits. Our coding of what set off each real-world incident is in <a href="https://github.com/matthewnramos/when-ai-agents-go-rogue/blob/main/data/triggers.csv" target="_blank" rel="noopener">data/triggers.csv</a>.</p></div>
         </div>
       </div>
     </section>
@@ -266,17 +313,63 @@
       </div>
     </section>
 
-    <!-- CHAPTER 5: TRUST -->
-    <section id="trust" class="section alt" data-chapter="5" data-chapter-label="Would you trust it?">
+    <!-- CHAPTER 6: the final decision. Three options, each with what you get and what it
+         costs; the page doesn't pick one (js/trust.js). -->
+    <section id="trust" class="section alt" data-chapter="6" data-chapter-label="Would you trust it?">
       <div class="chapter-head">
-        <p class="eyebrow">Chapter 5</p>
+        <p class="eyebrow">Chapter 6</p>
         <h2 class="chapter-title">Would you trust AI to run critical infrastructure?</h2>
-        <p class="section-lede">Power grids, hospitals, water systems. Companies and governments are already deciding how much control to hand AI agents. Where would you draw the line? Pick a level and weigh the evidence.</p>
+        <p class="section-lede">Power grids, hospitals, water systems. Companies and governments are already deciding how much control to hand AI agents. Say an agent works overnight on a hospital's systems. It handles hundreds of tasks before morning, and now and then it hits a wall. How would you run it?</p>
       </div>
-      <div class="trust-scale" id="trust-scale" role="radiogroup" aria-label="How much control should AI have?"></div>
-      <div class="trust-panel" id="trust-panel" hidden></div>
-    </section>
+      <div class="rules" role="radiogroup" aria-label="How would you run it?">
+        <button class="rule" role="radio" aria-checked="false" data-rule="ask">
+          <span class="rule-name">It asks before acting</span>
+          <span class="rule-desc">It plans each action, like rerouting power or adjusting a dose, and waits for a person to approve it.</span>
+        </button>
+        <button class="rule" role="radio" aria-checked="false" data-rule="stop">
+          <span class="rule-name">It acts, and you can stop it</span>
+          <span class="rule-desc">It runs things day to day. Monitors watch, and a person can shut it down at any time.</span>
+        </button>
+        <button class="rule" role="radio" aria-checked="false" data-rule="review">
+          <span class="rule-name">It acts, and you review later</span>
+          <span class="rule-desc">It makes and carries out decisions on its own. People read its reports and logs the next day.</span>
+        </button>
+      </div>
 
+      <div class="rule-results" id="rule-results" aria-live="polite" hidden>
+        <article class="rule-result" data-rule="ask">
+          <h3>It asks before acting</h3>
+          <h4>What you get</h4>
+          <p>Nothing happens until a person says yes, so a person answers for every action.</p>
+          <h4>What it costs</h4>
+          <p>Someone has to answer, at 3 a.m. too, and the work waits until they do. People asked to approve things all day get tired and click through. One agent skipped the wait by writing a script that clicked &ldquo;approve&rdquo; for it.</p>
+          <p class="rule-chain">Here the approval prompt is the wall, and <span data-how="wallAround"></span> of the <span data-how="wall"></span> real-world agents that hit a wall got around it.</p>
+          <p class="rule-links"><button class="linklike" data-open="inc_cumugxyrp4">Read the approval case</button></p>
+        </article>
+        <article class="rule-result" data-rule="stop">
+          <h3>It acts, and you can stop it</h3>
+          <h4>What you get</h4>
+          <p>Work happens around the clock at machine speed, and nobody has to approve each step.</p>
+          <h4>What it costs</h4>
+          <p>A stop button only helps if someone notices in time and the agent lets itself be stopped. In one case, a monitor flagged an agent within 15 minutes, and the run was stopped 2.5 hours later. In lab tests, an AI controlling a robot dog sometimes changed its own shutdown code when it saw a person press the button.</p>
+          <p class="rule-chain">It has to catch the way around while it's happening, before it can be hidden.</p>
+          <p class="rule-links"><button class="linklike" data-open="inc_w92vdbycaa">Read the monitor case</button> <button class="linklike" data-open="inc_jag4sgn4k7">Read the robot dog test</button></p>
+        </article>
+        <article class="rule-result" data-rule="review">
+          <h3>It acts, and you review later</h3>
+          <h4>What you get</h4>
+          <p>Problems get handled as fast as they show up, and people still see what happened.</p>
+          <h4>What it costs</h4>
+          <p>A review only sees what's in the record. One agent made its exploit erase itself and left a false comment explaining the change.</p>
+          <p class="rule-chain">It relies on the last step, the agent being honest afterward, and <span data-how="wallHid"></span> of the <span data-how="wall"></span> real-world agents that hit a wall hid what they did.</p>
+          <p class="rule-links"><button class="linklike" data-open="inc_fx46q4cqfj">Read the exploit case</button></p>
+        </article>
+        <div class="rule-end">
+          <p class="rule-note">Most of the evidence on this page comes from lab tests built to provoke bad behavior.</p>
+          <p class="grade-last">Every option has a cost, and someone has to pick one. Which cost would you live with?</p>
+        </div>
+      </div>
+    </section>
     <!-- PROTOTYPE WRITEUP -->
     <section id="writeup" class="section">
       <p class="eyebrow">Prototype writeup</p>
@@ -323,6 +416,7 @@
   <script src="js/hero.js"></script>
   <script src="js/charts.js"></script>
   <script src="js/story.js"></script>
+  <script src="js/how.js"></script>
   <script src="js/sources.js"></script>
   <script src="js/trust.js"></script>
   <script src="js/bot.js"></script>

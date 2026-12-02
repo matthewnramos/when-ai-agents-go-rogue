@@ -100,6 +100,7 @@ App.openIncident = (id) => {
     <p class="drawer-summary">${e(d.summary)}</p>
     <h4>What happened</h4>
     <p>${e(d.what)}</p>
+    ${d.triggerNote ? `<h4>What set it off (our coding)</h4><p>${e(d.triggerNote)}</p>` : ""}
     ${d.affected ? `<h4>Who was affected</h4><p>${e(d.affected)}</p>` : ""}
     ${d.model ? `<h4>AI model</h4><p>${e(d.model)}${d.developer ? ` (${e(d.developer)})` : ""}</p>` : ""}
     <div class="drawer-links">
