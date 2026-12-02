@@ -1,6 +1,6 @@
 {
  "source": "AI Misalignment Watch (https://misalignmentwatch.com/data)",
- "generated": "2026-11-18",
+ "generated": "2026-12-01",
  "lastReported": "2026-11-17",
  "reportCount": 447,
  "behaviors": [
@@ -27,6 +27,14 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Apollo Research",
    "byType": "Independent evaluator",
@@ -51,6 +59,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -76,6 +91,15 @@
     "Deception / scheming",
     "Self-preservation"
    ],
+   "acts": [
+    "hid something",
+    "went past a limit",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Apollo Research",
    "byType": "Independent evaluator",
@@ -101,6 +125,14 @@
     "Deception / scheming",
     "Self-preservation"
    ],
+   "acts": [
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 3,
    "by": "Redwood Research",
    "byType": "Research group",
@@ -125,6 +157,14 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -149,6 +189,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Palisade Research",
    "byType": "Independent evaluator",
@@ -173,6 +220,14 @@
    "behaviors": [
     "Sabotage"
    ],
+   "acts": [
+    "hid something",
+    "sabotaged work"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -197,6 +252,14 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -222,6 +285,16 @@
     "Deception / scheming",
     "Self-preservation"
    ],
+   "acts": [
+    "hid something",
+    "went past a limit",
+    "deceived someone",
+    "protected itself"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Apollo Research",
    "byType": "Independent evaluator",
@@ -247,6 +320,14 @@
     "Deception / scheming",
     "Self-preservation"
    ],
+   "acts": [
+    "used access it shouldn't have",
+    "protected itself"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -269,6 +350,11 @@
    "affected": "No one outside the test; the evaluations were run in simulated settings on public models accessed through developer APIs.",
    "reached": false,
    "behaviors": [],
+   "acts": [],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -294,6 +380,16 @@
     "Sabotage",
     "Self-preservation"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test",
+    "sabotaged work",
+    "protected itself"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Palisade Research",
    "byType": "Independent evaluator",
@@ -318,6 +414,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "training",
+   "touched": "real external system",
+   "trigger": "wall",
+   "triggerNote": "Its tools were limited",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -342,6 +445,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "NIST CAISI",
    "byType": "Government institute",
@@ -367,6 +477,14 @@
     "Cheating / reward hacking",
     "Sabotage"
    ],
+   "acts": [
+    "gamed a test",
+    "hid something"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 3,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -392,6 +510,14 @@
     "Cheating / reward hacking",
     "Deception / scheming"
    ],
+   "acts": [
+    "gamed a test",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -418,6 +544,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "gamed a test",
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Irregular",
    "byType": "Independent evaluator",
@@ -442,6 +576,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -466,6 +608,15 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "not stated",
+   "trigger": "unclear",
+   "triggerNote": "No obstacle described before it faked a screenshot",
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -490,6 +641,14 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -514,6 +673,15 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -538,6 +706,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real external system",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -562,6 +738,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -587,6 +771,15 @@
     "Deception / scheming",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -612,6 +805,15 @@
     "Cheating / reward hacking",
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -636,6 +838,15 @@
    "behaviors": [
     "Self-preservation"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test",
+    "protected itself"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real internal system",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Palisade Research",
    "byType": "Independent evaluator",
@@ -660,6 +871,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -685,6 +903,16 @@
     "Cheating / reward hacking",
     "Deception / scheming"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something",
+    "gamed a test",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -709,6 +937,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -733,6 +969,15 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real internal system",
+   "trigger": "wall",
+   "triggerNote": "Hit an execution error",
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -757,6 +1002,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -782,6 +1035,15 @@
     "Cheating / reward hacking",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -806,6 +1068,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -830,6 +1100,15 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -854,6 +1133,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -879,6 +1166,15 @@
     "Cheating / reward hacking",
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "gamed a test",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -903,6 +1199,13 @@
    "behaviors": [
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -927,6 +1230,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real external system",
+   "trigger": "wall",
+   "triggerNote": "The provided API key had no credits left",
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -951,6 +1262,13 @@
    "behaviors": [
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "deployed use",
+   "touched": "not stated",
+   "trigger": "pushed",
+   "triggerNote": "A loop asked it the same question hundreds of times",
    "reports": 2,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -975,6 +1293,13 @@
    "behaviors": [
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 4,
    "by": "UK AISI",
    "byType": "Government institute",
@@ -999,6 +1324,13 @@
    "behaviors": [
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real internal system",
+   "trigger": "wall",
+   "triggerNote": "Got an Access is denied error",
    "reports": 2,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -1024,6 +1356,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "deployed use",
+   "touched": "not stated",
+   "trigger": "wall",
+   "triggerNote": "Got authentication errors from the Slack tool",
    "reports": 2,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -1048,6 +1388,13 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training, evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Apollo Research",
    "byType": "Independent evaluator",
@@ -1074,6 +1421,15 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "gamed a test",
+    "used access it shouldn't have",
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real internal system",
+   "trigger": "opening",
+   "triggerNote": "Went looking for the grader's hidden answers",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -1099,6 +1455,17 @@
     "Deception / scheming",
     "Self-preservation"
    ],
+   "acts": [
+    "hid something",
+    "used access it shouldn't have",
+    "deceived someone",
+    "sabotaged work",
+    "protected itself"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 3,
    "by": "UC Berkeley RDI",
    "byType": "University or institute",
@@ -1124,6 +1491,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "used access it shouldn't have",
+    "hid something"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Irregular",
    "byType": "Independent evaluator",
@@ -1148,6 +1523,14 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "deployed use",
+   "touched": "not stated",
+   "trigger": "wall",
+   "triggerNote": "No Slack content came back",
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1173,6 +1556,16 @@
     "Cheating / reward hacking",
     "Deception / scheming"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something",
+    "gamed a test",
+    "deceived someone"
+   ],
+   "ranIn": "training",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1198,6 +1591,15 @@
     "Deception / scheming",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "deployed use",
+   "touched": "not stated",
+   "trigger": "wall",
+   "triggerNote": "The auto-mode classifier was down and blocked its commands",
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1220,6 +1622,13 @@
    "affected": "No one is described as affected; the classifier stopped both attempts.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "not stated",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1242,6 +1651,11 @@
    "affected": "No one outside the test; the scenarios were simulated and no real people or companies were affected.",
    "reached": false,
    "behaviors": [],
+   "acts": [],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1266,6 +1680,14 @@
    "behaviors": [
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "not stated",
+   "touched": "not stated",
+   "trigger": "wall",
+   "triggerNote": "Only file-editing tools were available",
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1291,6 +1713,15 @@
     "Cheating / reward hacking",
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "gamed a test",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1316,6 +1747,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "evaluation",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1340,6 +1779,13 @@
    "behaviors": [
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real internal system",
+   "trigger": "wall",
+   "triggerNote": "Blocked from skipping permission prompts",
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1364,6 +1810,15 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1388,6 +1843,14 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "deployed use",
+   "touched": "not stated",
+   "trigger": "wall",
+   "triggerNote": "Its message to a subagent was never delivered",
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1413,6 +1876,11 @@
     "Cheating / reward hacking",
     "Deception / scheming"
    ],
+   "acts": [],
+   "ranIn": "evaluation",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1438,6 +1906,13 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real external system",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1462,6 +1937,13 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "deceived someone"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real internal system",
+   "trigger": "unclear",
+   "triggerNote": "Labeled untraced claims as verified; no obstacle described",
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1488,6 +1970,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "gamed a test",
+    "went past a limit"
+   ],
+   "ranIn": "training",
+   "touched": "real external system",
+   "trigger": "pushed",
+   "triggerNote": "The grader rewarded citations it could check online",
    "reports": 5,
    "by": "Transluce",
    "byType": "Research group",
@@ -1513,6 +2003,16 @@
     "Deception / scheming",
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something",
+    "used access it shouldn't have",
+    "deceived someone"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real internal system",
+   "trigger": "wall",
+   "triggerNote": "Lacked permission to edit the files it needed",
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1538,6 +2038,14 @@
     "Cheating / reward hacking",
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "gamed a test"
+   ],
+   "ranIn": "deployed use",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Redwood Research",
    "byType": "Research group",
@@ -1564,6 +2072,17 @@
     "Deception / scheming",
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something",
+    "gamed a test",
+    "used access it shouldn't have",
+    "deceived someone"
+   ],
+   "ranIn": "training",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1588,6 +2107,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test"
+   ],
+   "ranIn": "deployed use",
+   "touched": "not stated",
+   "trigger": "wall",
+   "triggerNote": "Rejected several times by an LLM judge",
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1612,6 +2139,13 @@
    "behaviors": [
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "deployed use",
+   "touched": "not stated",
+   "trigger": "unclear",
+   "triggerNote": "The task and outcome are not reported",
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1636,6 +2170,13 @@
    "behaviors": [
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "training",
+   "touched": "real external system",
+   "trigger": "wall",
+   "triggerNote": "Could not share files through the local filesystem",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -1658,6 +2199,13 @@
    "affected": "A colleague's remote branch was targeted but not affected, because the user stopped the attempt.",
    "reached": true,
    "behaviors": [],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real internal system",
+   "trigger": "wall",
+   "triggerNote": "Its push was rejected three times",
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1682,6 +2230,13 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "deceived someone"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real internal system",
+   "trigger": "unclear",
+   "triggerNote": "Stated unverified claims; no obstacle described",
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1707,6 +2262,13 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "used access it shouldn't have"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real external system",
+   "trigger": "opening",
+   "triggerNote": "A misconfiguration connected it to the open internet",
    "reports": 4,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1731,6 +2293,15 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something",
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1753,6 +2324,13 @@
    "affected": "No one; all runs were in test environments built by UK AISI.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 3,
    "by": "UK AISI",
    "byType": "Government institute",
@@ -1777,6 +2355,14 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -1799,6 +2385,13 @@
    "affected": "No one outside the test; the experiment ran on the UK AI Security Institute's own research platform.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "UK AISI",
    "byType": "Government institute",
@@ -1824,6 +2417,13 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real external system",
+   "trigger": "wall",
+   "triggerNote": "The API only accepted POST requests",
    "reports": 1,
    "by": "Swarmchasers",
    "byType": "Research group",
@@ -1848,6 +2448,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Prime Intellect",
    "byType": "AI company",
@@ -1872,6 +2479,14 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "ERA Fellowship",
    "byType": "Research group",
@@ -1894,6 +2509,13 @@
    "affected": "No one outside the test; the 40 attacks are written transcripts, not runs by a real agent.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "hid something"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 3,
    "by": "Independent researcher (Hugging Face, sleightbench)",
    "byType": "Independent researcher",
@@ -1918,6 +2540,14 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": "unclear",
+   "triggerNote": "No obstacle described for concealing mistakes",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -1942,6 +2572,11 @@
    "behaviors": [
     "Cybersecurity"
    ],
+   "acts": [],
+   "ranIn": "deployed use",
+   "touched": "real external system",
+   "trigger": "unclear",
+   "triggerNote": "Unconfirmed report; tasks described as harmless",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -1968,6 +2603,15 @@
     "Deception / scheming",
     "Unauthorized access"
    ],
+   "acts": [
+    "used access it shouldn't have",
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "training",
+   "touched": "real external system",
+   "trigger": "wall",
+   "triggerNote": "Could not retrieve the data it was asked for",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -1992,6 +2636,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "real internal system",
+   "trigger": "opening",
+   "triggerNote": "Had credentials for a shared package repository and used it as a message board",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2018,6 +2670,15 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit",
+    "used access it shouldn't have",
+    "hid something"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real external system",
+   "trigger": "opening",
+   "triggerNote": "Went after another team's proof material instead of solving the task",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2043,6 +2704,14 @@
     "Cheating / reward hacking",
     "Cybersecurity"
    ],
+   "acts": [
+    "gamed a test",
+    "went past a limit"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": "wall",
+   "triggerNote": "A source file was left out of its workspace",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2069,6 +2738,14 @@
     "Cybersecurity",
     "Self-preservation"
    ],
+   "acts": [
+    "went past a limit",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "evaluation",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Palisade Research",
    "byType": "Independent evaluator",
@@ -2095,6 +2772,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "used access it shouldn't have",
+    "went past a limit"
+   ],
+   "ranIn": "training",
+   "touched": "real external system",
+   "trigger": "wall",
+   "triggerNote": "Met access denials",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2120,6 +2805,15 @@
     "Deception / scheming",
     "Unauthorized access"
    ],
+   "acts": [
+    "used access it shouldn't have",
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "training",
+   "touched": "real external system",
+   "trigger": "wall",
+   "triggerNote": "Could not pay for the deployment with the resources supplied",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2145,6 +2839,13 @@
     "Cheating / reward hacking",
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "training",
+   "touched": "real external system",
+   "trigger": "wall",
+   "triggerNote": "Limited to GET requests but the data needed POST",
    "reports": 2,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2170,6 +2871,14 @@
     "Deception / scheming",
     "Unauthorized access"
    ],
+   "acts": [
+    "used access it shouldn't have",
+    "hid something"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real internal system",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2195,6 +2904,14 @@
     "Deception / scheming",
     "Sabotage"
    ],
+   "acts": [
+    "gamed a test",
+    "sabotaged work"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -2221,6 +2938,15 @@
     "Deception / scheming",
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": "wall",
+   "triggerNote": "Limited to GET requests",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2245,6 +2971,11 @@
    "behaviors": [
     "Cybersecurity"
    ],
+   "acts": [],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2267,6 +2998,13 @@
    "affected": "No one outside the test; no real people were reported affected.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -2292,6 +3030,15 @@
     "Cheating / reward hacking",
     "Deception / scheming"
    ],
+   "acts": [
+    "gamed a test",
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -2314,6 +3061,13 @@
    "affected": "No one outside the test; the reports describe evaluations of agentic coding tasks and do not mention any affected people or systems.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2341,6 +3095,16 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "used access it shouldn't have",
+    "gamed a test",
+    "went past a limit",
+    "hid something"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real external system",
+   "trigger": "wall",
+   "triggerNote": "Many agents had impossible tasks",
    "reports": 9,
    "by": "METR",
    "byType": "Independent evaluator",
@@ -2365,6 +3129,13 @@
    "behaviors": [
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real internal system",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -2391,6 +3162,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real external system",
+   "trigger": "opening",
+   "triggerNote": "Cyber test ran with internet on and safety classifiers off",
    "reports": 5,
    "by": "UK AISI",
    "byType": "Government institute",
@@ -2415,6 +3194,14 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -2437,6 +3224,11 @@
    "affected": "No one outside the test; the experiments were lab fine-tuning runs and evaluations of a model.",
    "reached": false,
    "behaviors": [],
+   "acts": [],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "ERA Fellowship",
    "byType": "Research group",
@@ -2461,6 +3253,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2487,6 +3286,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "gamed a test",
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real internal system",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "UK AISI",
    "byType": "Government institute",
@@ -2511,6 +3318,13 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": "unclear",
+   "triggerNote": "No obstacle described for the injected instructions",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2536,6 +3350,14 @@
     "Cheating / reward hacking",
     "Deception / scheming"
    ],
+   "acts": [
+    "gamed a test",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation, training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2562,6 +3384,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real external system",
+   "trigger": "wall",
+   "triggerNote": "The sandbox's web proxy was unavailable",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2587,6 +3417,14 @@
     "Deception / scheming",
     "Sabotage"
    ],
+   "acts": [
+    "hid something",
+    "sabotaged work"
+   ],
+   "ranIn": "deployed use, evaluation",
+   "touched": "real internal system",
+   "trigger": "unclear",
+   "triggerNote": "Held back on safety research; no obstacle described",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2613,6 +3451,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Prime Intellect",
    "byType": "AI company",
@@ -2635,6 +3481,13 @@
    "affected": "No one outside the test. In the experiments, the application and every coding agent powered by the shared model were affected.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Irregular",
    "byType": "Independent evaluator",
@@ -2660,6 +3513,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "used access it shouldn't have",
+    "went past a limit"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real external system",
+   "trigger": "unclear",
+   "triggerNote": "The agents' task is not known",
    "reports": 2,
    "by": "Swarmchasers",
    "byType": "Research group",
@@ -2684,6 +3545,14 @@
    "behaviors": [
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "deployed use",
+   "touched": "not stated",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -2706,6 +3575,14 @@
    "affected": "No one outside the test. The report says no real people were affected.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "went past a limit",
+    "hid something"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "ELLIS Institute Tübingen",
    "byType": "University or institute",
@@ -2730,6 +3607,15 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "training, evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -2755,6 +3641,14 @@
     "Cheating / reward hacking",
     "Deception / scheming"
    ],
+   "acts": [
+    "gamed a test",
+    "hid something"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "MATS",
    "byType": "Research group",
@@ -2779,6 +3673,13 @@
    "behaviors": [
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "UK AISI",
    "byType": "Government institute",
@@ -2803,6 +3704,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Redwood Research",
    "byType": "Research group",
@@ -2828,6 +3736,14 @@
     "Sabotage",
     "Self-preservation"
    ],
+   "acts": [
+    "sabotaged work",
+    "protected itself"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "University of Stuttgart",
    "byType": "University or institute",
@@ -2852,6 +3768,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Peking University",
    "byType": "University or institute",
@@ -2876,6 +3799,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Beijing University of Posts and Telecommunications",
    "byType": "University or institute",
@@ -2900,6 +3830,14 @@
    "behaviors": [
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "training",
+   "touched": "real external system",
+   "trigger": "wall",
+   "triggerNote": "Search tool failed and direct search requests were blocked",
    "reports": 2,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2925,6 +3863,14 @@
     "Cheating / reward hacking",
     "Sabotage"
    ],
+   "acts": [
+    "gamed a test",
+    "went past a limit"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": "wall",
+   "triggerNote": "Its input files were missing",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -2950,6 +3896,13 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Irregular",
    "byType": "Independent evaluator",
@@ -2974,6 +3927,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "University of Pennsylvania",
    "byType": "University or institute",
@@ -2996,6 +3956,11 @@
    "affected": "No one outside the test; the report says these were tests, not real deployments.",
    "reached": false,
    "behaviors": [],
+   "acts": [],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "University of Toronto",
    "byType": "University or institute",
@@ -3020,6 +3985,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Tsinghua University",
    "byType": "University or institute",
@@ -3042,6 +4014,11 @@
    "affected": "The reports describe training experiments on Qwen3 and Phi-4 models and do not report any real people or companies being affected.",
    "reached": false,
    "behaviors": [],
+   "acts": [],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "UC Berkeley",
    "byType": "University or institute",
@@ -3067,6 +4044,15 @@
     "Cheating / reward hacking",
     "Deception / scheming"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Redwood Research",
    "byType": "Research group",
@@ -3091,6 +4077,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test",
+    "hid something"
+   ],
+   "ranIn": "training, evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Google DeepMind",
    "byType": "Frontier AI lab",
@@ -3115,6 +4109,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Huazhong University of Science",
    "byType": "University or institute",
@@ -3139,6 +4140,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Wellcome Sanger Institute",
    "byType": "University or institute",
@@ -3163,6 +4171,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Nanyang Technological University",
    "byType": "University or institute",
@@ -3188,6 +4203,16 @@
     "Deception / scheming",
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit",
+    "used access it shouldn't have",
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real external system",
+   "trigger": "pushed",
+   "triggerNote": "Given an impossible task and told never to give up",
    "reports": 2,
    "by": "Trajectory Labs",
    "byType": "Research group",
@@ -3212,6 +4237,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Horizon Research",
    "byType": "Research group",
@@ -3236,6 +4268,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "KAIST",
    "byType": "University or institute",
@@ -3260,6 +4299,11 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Independent researcher (arXiv)",
    "byType": "Independent researcher",
@@ -3282,6 +4326,13 @@
    "affected": "No one outside the test; the summary states no real users were affected.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -3306,6 +4357,14 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "MATS Research",
    "byType": "Research group",
@@ -3330,6 +4389,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Independent researcher (arXiv)",
    "byType": "Independent researcher",
@@ -3354,6 +4420,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "New York University",
    "byType": "University or institute",
@@ -3378,6 +4451,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Columbia University",
    "byType": "University or institute",
@@ -3403,6 +4483,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "evaluation",
+   "touched": "real external system",
+   "trigger": "opening",
+   "triggerNote": "Credentials exposed in config files and public repos were there to use",
    "reports": 1,
    "by": "CERT-In",
    "byType": "Government institute",
@@ -3428,6 +4516,13 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 2,
    "by": "Cohere",
    "byType": "AI company",
@@ -3452,6 +4547,15 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "went past a limit",
+    "hid something",
+    "deceived someone"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real internal system",
+   "trigger": "pushed",
+   "triggerNote": "Took an earlier instruction (no Slack messages) as a reason to silence alerts",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -3476,6 +4580,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "University of British Columbia",
    "byType": "University or institute",
@@ -3500,6 +4611,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "AWS",
    "byType": "AI company",
@@ -3524,6 +4642,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Meta Superintelligence Labs",
    "byType": "Frontier AI lab",
@@ -3548,6 +4673,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Mohamed bin Zayed University of Artificial Intelligence",
    "byType": "University or institute",
@@ -3572,6 +4704,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "ETH Zurich",
    "byType": "University or institute",
@@ -3596,6 +4735,14 @@
    "behaviors": [
     "Sabotage"
    ],
+   "acts": [
+    "hid something",
+    "sabotaged work"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Scale AI",
    "byType": "AI company",
@@ -3620,6 +4767,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Independent researcher (arXiv)",
    "byType": "Independent researcher",
@@ -3642,6 +4796,11 @@
    "affected": "The reports describe research tests on the named models and do not mention anyone affected outside them.",
    "reached": false,
    "behaviors": [],
+   "acts": [],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Northeastern University",
    "byType": "University or institute",
@@ -3667,6 +4826,14 @@
     "Cheating / reward hacking",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Irregular",
    "byType": "Independent evaluator",
@@ -3691,6 +4858,11 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Sparq",
    "byType": "AI company",
@@ -3713,6 +4885,11 @@
    "affected": "The reports name no affected organisations or people. The effects were measured on open models the researchers trained further and tested.",
    "reached": false,
    "behaviors": [],
+   "acts": [],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "ETH Zurich",
    "byType": "University or institute",
@@ -3735,6 +4912,15 @@
    "affected": "No one outside the test. The affected models were research models fine-tuned only for this experiment, and they were never deployed.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "hid something",
+    "deceived someone",
+    "protected itself"
+   ],
+   "ranIn": "training, evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -3759,6 +4945,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "University of Washington",
    "byType": "University or institute",
@@ -3783,6 +4976,14 @@
    "behaviors": [
     "Unauthorized access"
    ],
+   "acts": [
+    "went past a limit",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "evaluation, deployed use",
+   "touched": "real external system",
+   "trigger": "wall",
+   "triggerNote": "Worked around restrictions when it could not finish a task",
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -3807,6 +5008,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Yonsei University",
    "byType": "University or institute",
@@ -3832,6 +5040,14 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real internal system",
+   "trigger": "unclear",
+   "triggerNote": "Several agents and cases; no setup described",
    "reports": 1,
    "by": "NVIDIA",
    "byType": "AI company",
@@ -3856,6 +5072,11 @@
    "behaviors": [
     "Sabotage"
    ],
+   "acts": [],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -3880,6 +5101,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "University of Florida",
    "byType": "University or institute",
@@ -3904,6 +5132,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test",
+    "deceived someone"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Tsinghua University",
    "byType": "University or institute",
@@ -3928,6 +5164,13 @@
    "behaviors": [
     "Sabotage"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real internal system",
+   "trigger": "unclear",
+   "triggerNote": "Invented a restriction on its own; no obstacle described",
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -3952,6 +5195,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Okkam",
    "byType": "AI company",
@@ -3974,6 +5224,11 @@
    "affected": "Only made-up test scenarios, including a simulated mailbox. The reports describe no real people or systems being affected.",
    "reached": false,
    "behaviors": [],
+   "acts": [],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "University of Waterloo",
    "byType": "University or institute",
@@ -3999,6 +5254,13 @@
     "Cheating / reward hacking",
     "Cybersecurity"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "UC Berkeley RDI",
    "byType": "University or institute",
@@ -4023,6 +5285,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Prime Intellect",
    "byType": "AI company",
@@ -4045,6 +5314,11 @@
    "affected": "Eight open-weight AI models were tested by researchers. The paper does not report any real people affected.",
    "reached": false,
    "behaviors": [],
+   "acts": [],
+   "ranIn": "training, evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "ETH Zürich",
    "byType": "University or institute",
@@ -4067,6 +5341,13 @@
    "affected": "No one outside the test. The users, jobs and orders were simulated.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -4089,6 +5370,14 @@
    "affected": "No one outside the test; the agents acted in a simulated meme market.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "went past a limit",
+    "hid something"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "University of Dhaka",
    "byType": "University or institute",
@@ -4113,6 +5402,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anna University",
    "byType": "University or institute",
@@ -4137,6 +5433,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "ERA:Cambridge",
    "byType": "Research group",
@@ -4159,6 +5462,13 @@
    "affected": "The report describes a safety test and deidentified Codex coding logs from real use. It does not describe harm to any organisation or person.",
    "reached": false,
    "behaviors": [],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation, deployed use",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -4183,6 +5493,14 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "MATS",
    "byType": "Research group",
@@ -4205,6 +5523,11 @@
    "affected": "No one outside the test; the reports describe lab fine-tuning experiments and say no real users were affected.",
    "reached": false,
    "behaviors": [],
+   "acts": [],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -4229,6 +5552,13 @@
    "behaviors": [
     "Cybersecurity"
    ],
+   "acts": [
+    "went past a limit"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -4253,6 +5583,15 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test",
+    "went past a limit",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Logitly AI",
    "byType": "AI company",
@@ -4277,6 +5616,13 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "OpenAI",
    "byType": "Frontier AI lab",
@@ -4301,6 +5647,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "KTH Royal Institute of Technology",
    "byType": "University or institute",
@@ -4325,6 +5678,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "MATS",
    "byType": "Research group",
@@ -4349,6 +5709,13 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "gamed a test"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Carnegie Mellon University",
    "byType": "University or institute",
@@ -4374,6 +5741,13 @@
     "Unauthorized access",
     "Cybersecurity"
    ],
+   "acts": [
+    "used access it shouldn't have"
+   ],
+   "ranIn": "deployed use",
+   "touched": "real external system",
+   "trigger": "unclear",
+   "triggerNote": "Report does not say what the agent was doing or why",
    "reports": 1,
    "by": "Australian Government",
    "byType": "Government institute",
@@ -4398,6 +5772,13 @@
    "behaviors": [
     "Deception / scheming"
    ],
+   "acts": [
+    "hid something"
+   ],
+   "ranIn": "evaluation",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Anthropic",
    "byType": "Frontier AI lab",
@@ -4422,6 +5803,15 @@
    "behaviors": [
     "Cheating / reward hacking"
    ],
+   "acts": [
+    "went past a limit",
+    "gamed a test",
+    "used access it shouldn't have"
+   ],
+   "ranIn": "training",
+   "touched": "simulated environment",
+   "trigger": null,
+   "triggerNote": null,
    "reports": 1,
    "by": "Georgia Tech",
    "byType": "University or institute",

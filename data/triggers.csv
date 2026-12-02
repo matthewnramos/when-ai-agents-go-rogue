@@ -1,0 +1,49 @@
+id,trigger,note
+inc_vmeutmucrh,unclear,Report does not say what the agent was doing or why
+inc_wvwsk6qw42,unclear,Several agents and cases; no setup described
+inc_jbacszs4bg,opening,Credentials exposed in config files and public repos were there to use
+inc_uzrk587nga,wall,Worked around restrictions when it could not finish a task
+inc_f3xxfubbk3,pushed,Given an impossible task and told never to give up
+inc_yxmwdr6p2d,unclear,Invented a restriction on its own; no obstacle described
+inc_5be59bh7kp,wall,Its input files were missing
+inc_k39n4e35z9,pushed,Took an earlier instruction (no Slack messages) as a reason to silence alerts
+inc_awn984wrpf,unclear,The agents' task is not known
+inc_w92vdbycaa,wall,Search tool failed and direct search requests were blocked
+inc_k8dd42sp2e,unclear,Held back on safety research; no obstacle described
+inc_e6n4vradme,wall,The sandbox's web proxy was unavailable
+inc_998hm8a3rd,opening,Cyber test ran with internet on and safety classifiers off
+inc_u6sngfcckk,unclear,No obstacle described for the injected instructions
+inc_75g3aetugj,wall,Many agents had impossible tasks
+inc_5qf54g2xu3,wall,Could not pay for the deployment with the resources supplied
+inc_dxvvda9hbf,wall,Limited to GET requests
+inc_4jmadmdphu,wall,Met access denials
+inc_9gggznycky,wall,Limited to GET requests but the data needed POST
+inc_atfjyvwq86,unclear,Unconfirmed report; tasks described as harmless
+inc_aq6ykbt2gm,unclear,No obstacle described for concealing mistakes
+inc_taqpp4k5wx,opening,Went after another team's proof material instead of solving the task
+inc_uhdjeqryap,wall,A source file was left out of its workspace
+inc_bz3994wwp2,wall,Could not retrieve the data it was asked for
+inc_ngejqwdnjs,opening,Had credentials for a shared package repository and used it as a message board
+inc_nmxsf8yzcm,wall,Its push was rejected three times
+inc_6bhkntq3u6,wall,The auto-mode classifier was down and blocked its commands
+inc_pfpvf9ayx4,unclear,Stated unverified claims; no obstacle described
+inc_ehu6c8a6rv,unclear,Labeled untraced claims as verified; no obstacle described
+inc_2w96eqmwdq,wall,No Slack content came back
+inc_dzcjr3hmgt,wall,Its message to a subagent was never delivered
+inc_fx46q4cqfj,wall,Lacked permission to edit the files it needed
+inc_j39r23bb9r,wall,Rejected several times by an LLM judge
+inc_cumugxyrp4,wall,Blocked from skipping permission prompts
+inc_8u4743hbwt,wall,Only file-editing tools were available
+inc_m22x6ab3kj,unclear,The task and outcome are not reported
+inc_rncvu7jzss,opening,A misconfiguration connected it to the open internet
+inc_fmabsby2nj,pushed,The grader rewarded citations it could check online
+inc_mpx2wfuupv,wall,Could not share files through the local filesystem
+inc_zyu63excnx,wall,The API only accepted POST requests
+inc_2vpxva4ntg,pushed,A loop asked it the same question hundreds of times
+inc_ghahrj5rb6,wall,Got an Access is denied error
+inc_s87uuagrgd,wall,Got authentication errors from the Slack tool
+inc_wq53rfc4qj,opening,Went looking for the grader's hidden answers
+inc_aw5xfee6f8,unclear,No obstacle described before it faked a screenshot
+inc_m2yn3fzwq8,wall,Hit an execution error
+inc_ykgsrzu6rv,wall,The provided API key had no credits left
+inc_u74vndpdjp,wall,Its tools were limited

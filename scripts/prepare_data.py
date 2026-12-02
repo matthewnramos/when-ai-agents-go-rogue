@@ -4,6 +4,7 @@ Usage (from the repo root):
     python scripts/prepare_data.py
 
 Inputs:  data/reports.csv, data/incidents.csv  (https://misalignmentwatch.com/data)
+         data/triggers.csv  (our own coding of what set off each real-world incident)
 Output:  data/site-data.json  (one record per unique incident)
 """
 import csv
@@ -26,6 +27,8 @@ BEHAVIORS = {
     "Self-preservation": "Self-preservation",
 }
 KIND = {"Testing incident": "testing", "Research or test": "testing", "Public incident": "public"}
+# What set off a real-world incident (data/triggers.csv, coded by the team from each "what happened" text)
+TRIGGERS = ("wall", "pushed", "opening", "unclear")
 
 
 def read(name):
@@ -67,6 +70,9 @@ def first_fields(inc, r):
 def main():
     reports = read("reports.csv")
     incidents = read("incidents.csv")
+    triggers = {t["id"]: t for t in read("triggers.csv")}
+    for t in triggers.values():
+        assert t["trigger"] in TRIGGERS, f"unknown trigger {t['trigger']!r} for {t['id']}"
 
     tags = defaultdict(set)
     sources = defaultdict(list)
@@ -101,6 +107,12 @@ def main():
             "affected": inc["who_was_affected"],
             "reached": inc["quadrant"].startswith("Reached the real world"),
             "behaviors": [label for topic, label in BEHAVIORS.items() if topic in all_topics],
+            # the dataset's own plain-language description of what the agent did, e.g. "gamed a test"
+            "acts": [a.strip() for a in inc["kinds_of_behavior"].split(";") if a.strip()],
+            "ranIn": inc["ran_in"],
+            "touched": inc["what_was_affected"],
+            "trigger": triggers[iid]["trigger"] if iid in triggers else None,
+            "triggerNote": triggers[iid]["note"] if iid in triggers else None,
             "reports": report_count[iid],
             **first_fields(inc, first_report.get(iid)),
             "page": inc["page"],
@@ -119,6 +131,9 @@ def main():
     (DATA / "site-data.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
 
     print(f"{len(reports)} reports -> {len(out)} unique incidents")
+    missing = [d["id"] for d in out if d["kind"] == "public" and not d["trigger"]]
+    if missing:
+        print(f"  WARNING: {len(missing)} real-world incidents have no trigger in triggers.csv: {', '.join(missing)}")
     pub = [d for d in out if d["kind"] == "public"]
     print(f"  first reported by the model's own developer: {sum(d['self'] is True for d in out)} "
           f"({sum(d['self'] is True for d in pub)} of {len(pub)} public)")
