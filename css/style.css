@@ -212,6 +212,7 @@ button { font: inherit; color: inherit; }
 .guess-row .btn:disabled { opacity: 0.45; cursor: default; filter: none; }
 .guess-result { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); color: var(--muted); }
 .guess-result strong { color: var(--text); }
+.guess-result .guess-hit { color: var(--ok); }
 .guess-answer { display: block; font-size: 1.7rem; font-weight: 800; line-height: 1.2; color: var(--text); margin-bottom: 4px; }
 .src-head { min-height: 112px; max-width: 860px; margin-bottom: 14px; }
 .chart .src-row-name { fill: var(--text); font-size: 13px; font-weight: 600; }

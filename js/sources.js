@@ -380,9 +380,15 @@ App.ready.then((data) => {
       mark.hidden = !revealed;
       btn.textContent = revealed ? "Guess again" : "Show me";
       btn.classList.toggle("ghost", revealed);
-      if (!revealed) return arrange("when", "all");
+      if (!revealed) {
+        // start over: the slider goes back to the middle for the next guess
+        range.value = Math.round(pub.length / 2);
+        show();
+        return arrange("when", "all");
+      }
       const g = +range.value, answer = selfPub.length, off = g - answer;
-      const verdict = Math.abs(off) <= 2 ? "Close." : off < 0 ? "More than you thought." : "Fewer than you thought.";
+      const verdict = off === 0 ? `<strong class="guess-hit">Exactly right.</strong>`
+        : Math.abs(off) <= 2 ? "Very close." : off < 0 ? "More than you thought." : "Fewer than you thought.";
       const share = Math.round((answer / pub.length) * 100);
       result.innerHTML = `<span class="guess-answer">${answer} of ${pub.length}</span>` +
         `You guessed <strong>${g}</strong>. ${verdict} About ${share}% of the real-world incidents were first reported by the company that built the model, ` +
